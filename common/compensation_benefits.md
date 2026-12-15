@@ -21,7 +21,7 @@ You get 12 paid leaves, 6 sick leaves, and 14 public holidays a year.
 
 You start earning leave from your first month. If you join on or before the 15th, you get a full day for that month. If you join after the 15th, you get half a day.
 
-- **Paid leaves**: At the end of the year, you can carry over up to 6 unused paid leaves. Once you've been here a year, you can also cash out unused paid leaves.
+- **Paid leaves**: Up to 6 unused paid leaves carry over each year. Unused paid leaves are encashed on exit, after completing one year at Better.
 - **Sick leaves**: These don't carry over and can't be cashed out.
 
 You can only take leave you've already earned, so there's no borrowing against future leave. During your notice period, you stop earning new leaves and shouldn't take time off. If you take leave but forget to log it in Keka, we'll deduct it from your balance.
